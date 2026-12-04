@@ -1,0 +1,6 @@
+{
+  "name": "phil413studio",
+  "description": "Portfolio website for an AI Content Marketer featuring work contents, classes, tutorials, and consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
